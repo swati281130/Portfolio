@@ -27,3 +27,12 @@ Open `index.html` in a browser. No build tools or dependencies are required.
 - `styles.css` — responsive dark theme and layout
 - `script.js` — mobile navigation and footer year
 - `assets/Swati-Chandravanshi-Resume.pdf` — résumé download
+
+
+## Latest update
+- Added Swati's profile photo at `assets/swati-profile.jpg`.
+- Added LinkedIn profile links to the MPPSC Recruitment Portal and MPPSC OTR project cards.
+- Kept the responsive dark theme and GitHub Pages-compatible relative asset paths.
+
+## Publish on GitHub Pages
+Upload the **contents** of this `swati-portfolio` folder to the root of the `Portfolio` repository (do not upload the outer folder itself). Keep `index.html`, `styles.css`, `script.js`, and the `assets` folder together, then commit the changes to `main`.
